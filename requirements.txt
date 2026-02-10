@@ -1,0 +1,8 @@
+# AI剧本审核数据看板依赖包清单
+# 使用方法：pip install -r requirements.txt
+
+streamlit>=1.31.0
+plotly>=5.18.0
+mysql-connector-python>=8.3.0
+pandas>=2.1.0
+numpy>=1.24.0

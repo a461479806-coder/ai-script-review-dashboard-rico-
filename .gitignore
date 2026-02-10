@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# 敏感信息
+*.env
+*password*
+*secret*
+
+# 日志
+*.log
+
+# 输出
+Review_Results/
+*.png
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
